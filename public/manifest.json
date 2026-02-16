@@ -1,0 +1,18 @@
+{
+  "name": "Voter Status Check",
+  "short_name": "Voter Status",
+  "description": "Check your voter registration status and fix issues fast.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
